@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Speaking Practice Portal",
+  "description": "Central practice portal linking IELTS Speaking Part 1, Part 2, and Part 3 simulators with interactive study guides and tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
